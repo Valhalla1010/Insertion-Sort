@@ -1,3 +1,3 @@
-C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Dubble Sort/cmake-build-debug/CMakeFiles/Dubble_Sort.dir
-C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Dubble Sort/cmake-build-debug/CMakeFiles/edit_cache.dir
-C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Dubble Sort/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Insertion Sort/INS_SORT/cmake-build-debug/CMakeFiles/INS_SORT.dir
+C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Insertion Sort/INS_SORT/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Insertion Sort/INS_SORT/cmake-build-debug/CMakeFiles/rebuild_cache.dir

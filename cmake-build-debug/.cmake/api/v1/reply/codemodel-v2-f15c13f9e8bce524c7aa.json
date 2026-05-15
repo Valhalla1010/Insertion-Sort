@@ -27,7 +27,7 @@
 					[
 						0
 					],
-					"name" : "Dubble_Sort",
+					"name" : "INS_SORT",
 					"targetIndexes" : 
 					[
 						0
@@ -38,9 +38,9 @@
 			[
 				{
 					"directoryIndex" : 0,
-					"id" : "Dubble_Sort::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-Dubble_Sort-Debug-109f2d75e041d66d3f13.json",
-					"name" : "Dubble_Sort",
+					"id" : "INS_SORT::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-INS_SORT-Debug-1b2a658de4f49ac5a383.json",
+					"name" : "INS_SORT",
 					"projectIndex" : 0
 				}
 			]
@@ -49,8 +49,8 @@
 	"kind" : "codemodel",
 	"paths" : 
 	{
-		"build" : "C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-\u00e5r/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Dubble Sort/cmake-build-debug",
-		"source" : "C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-\u00e5r/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Dubble Sort"
+		"build" : "C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-\u00e5r/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Insertion Sort/INS_SORT/cmake-build-debug",
+		"source" : "C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-\u00e5r/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Insertion Sort/INS_SORT"
 	},
 	"version" : 
 	{

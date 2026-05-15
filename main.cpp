@@ -1,12 +1,7 @@
 #include <iostream>
+#include "insert.sort.h"
 #include <fstream>
-#include "dubbleSort.h"
-#include <vector>
-#include <chrono>
-
-#include <cmath>
 #include <numeric>
-
 
 double mean(const std::vector<double>& src)
 {
@@ -29,8 +24,8 @@ double stdDev(const std::vector<double>& src)
 }
 
 int main() {
-    constexpr int maxN = 20000;
-    constexpr int step = 2000;
+    constexpr int maxN = 200000;
+    constexpr int step = 20000;
 
     std::vector<double> times;
     for (int n = step; n <= maxN; n += step) {
@@ -39,10 +34,11 @@ int main() {
             arr[i] = rand() % 100;
         }
         auto start = std::chrono::high_resolution_clock::now();
-        bubble_Sort(arr, n);
+        insertion_sort(arr, arr + n);
         auto end = std::chrono::high_resolution_clock::now();
         std::chrono::duration<double, std::milli> duration = end - start;
         times.push_back(duration.count());
+        std::cout << times.back() << ",";
     }
 
     std::ofstream outputFile("data.txt");
@@ -55,7 +51,7 @@ int main() {
         const int n = (i + 1) * step;
         const double t = times[i];
         const double s = stdDev(std::vector<double>(times.begin(), times.begin() + i + 1));
-        const int samples = i + 1;
+        const int samples = 5;
 
         outputFile << n << "\t\t" << t << "\t\t" << s << "\t\t" << samples << "\n";
         std::cout << n << "\t\t" << t << "\t\t" << s << "\t\t" << samples << "\n";
@@ -64,3 +60,4 @@ int main() {
     outputFile.close();
     return 0;
 }
+

@@ -1,18 +1,32 @@
-"C:\Program Files\JetBrains\CLion 2022.3.2\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug "-DCMAKE_MAKE_PROGRAM=C:/Program Files/JetBrains/CLion 2022.3.2/bin/ninja/win/x64/ninja.exe" -G Ninja -S "C:\Users\davii\OneDrive - Mittuniversitetet\Skrivbordet\Universitet\Andra-år\Term-2\Period-2\Algoritm och datastruk-(dt064G)\Dubble Sort" -B "C:\Users\davii\OneDrive - Mittuniversitetet\Skrivbordet\Universitet\Andra-år\Term-2\Period-2\Algoritm och datastruk-(dt064G)\Dubble Sort\cmake-build-debug"
+"C:\Program Files\JetBrains\CLion 2022.3.2\bin\cmake\win\x64\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug "-DCMAKE_MAKE_PROGRAM=C:/Program Files/JetBrains/CLion 2022.3.2/bin/ninja/win/x64/ninja.exe" -G Ninja -S "C:\Users\davii\OneDrive - Mittuniversitetet\Skrivbordet\Universitet\Andra-år\Term-2\Period-2\Algoritm och datastruk-(dt064G)\Insertion Sort\INS_SORT" -B "C:\Users\davii\OneDrive - Mittuniversitetet\Skrivbordet\Universitet\Andra-år\Term-2\Period-2\Algoritm och datastruk-(dt064G)\Insertion Sort\INS_SORT\cmake-build-debug"
 -- The C compiler identification is GNU 11.2.0
 -- The CXX compiler identification is GNU 11.2.0
 -- Detecting C compiler ABI info
+CMake Warning in C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Insertion Sort/INS_SORT/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-88fglf/CMakeLists.txt:
+  The object file directory
+
+    C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Insertion Sort/INS_SORT/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-88fglf/CMakeFiles/cmTC_82672.dir/./
+
+  has 238 characters.  The maximum full path to an object file is 250
+  characters (see CMAKE_OBJECT_PATH_MAX).  Object file
+
+    CMakeCCompilerABI.c.obj
+
+  cannot be safely placed under this directory.  The build may not work
+  correctly.
+
+
 -- Detecting C compiler ABI info - done
 -- Check for working C compiler: C:/Program Files/JetBrains/CLion 2022.3.2/bin/mingw/bin/gcc.exe - skipped
 -- Detecting C compile features
 -- Detecting C compile features - done
 -- Detecting CXX compiler ABI info
-CMake Warning in C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Dubble Sort/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-mbv5b5/CMakeLists.txt:
+CMake Warning in C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Insertion Sort/INS_SORT/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-15luwc/CMakeLists.txt:
   The object file directory
 
-    C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Dubble Sort/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-mbv5b5/CMakeFiles/cmTC_313ae.dir/./
+    C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Insertion Sort/INS_SORT/cmake-build-debug/CMakeFiles/CMakeScratch/TryCompile-15luwc/CMakeFiles/cmTC_c89e6.dir/./
 
-  has 226 characters.  The maximum full path to an object file is 250
+  has 238 characters.  The maximum full path to an object file is 250
   characters (see CMAKE_OBJECT_PATH_MAX).  Object file
 
     CMakeCXXCompilerABI.cpp.obj
@@ -27,4 +41,4 @@ CMake Warning in C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Univers
 -- Detecting CXX compile features - done
 -- Configuring done
 -- Generating done
--- Build files have been written to: C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Dubble Sort/cmake-build-debug
+-- Build files have been written to: C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Insertion Sort/INS_SORT/cmake-build-debug

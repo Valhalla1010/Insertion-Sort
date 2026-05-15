@@ -2,10 +2,10 @@
 	"artifacts" : 
 	[
 		{
-			"path" : "Dubble_Sort.exe"
+			"path" : "INS_SORT.exe"
 		},
 		{
-			"path" : "Dubble_Sort.pdb"
+			"path" : "INS_SORT.pdb"
 		}
 	],
 	"backtrace" : 1,
@@ -56,7 +56,7 @@
 			]
 		}
 	],
-	"id" : "Dubble_Sort::@6890427a1f51a3e7e1df",
+	"id" : "INS_SORT::@6890427a1f51a3e7e1df",
 	"link" : 
 	{
 		"commandFragments" : 
@@ -76,8 +76,8 @@
 		],
 		"language" : "CXX"
 	},
-	"name" : "Dubble_Sort",
-	"nameOnDisk" : "Dubble_Sort.exe",
+	"name" : "INS_SORT",
+	"nameOnDisk" : "INS_SORT.exe",
 	"paths" : 
 	{
 		"build" : ".",
@@ -98,13 +98,6 @@
 			[
 				1
 			]
-		},
-		{
-			"name" : "",
-			"sourceIndexes" : 
-			[
-				2
-			]
 		}
 	],
 	"sources" : 
@@ -117,13 +110,8 @@
 		},
 		{
 			"backtrace" : 1,
-			"path" : "dubbleSort.h",
+			"path" : "insert.sort.h",
 			"sourceGroupIndex" : 1
-		},
-		{
-			"backtrace" : 1,
-			"path" : "graph.py",
-			"sourceGroupIndex" : 2
 		}
 	],
 	"type" : "EXECUTABLE"

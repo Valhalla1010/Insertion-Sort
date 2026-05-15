@@ -1,8 +1,8 @@
-# Install script for directory: C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Dubble Sort
+# Install script for directory: C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Insertion Sort/INS_SORT
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
-  set(CMAKE_INSTALL_PREFIX "C:/Program Files (x86)/Dubble_Sort")
+  set(CMAKE_INSTALL_PREFIX "C:/Program Files (x86)/INS_SORT")
 endif()
 string(REGEX REPLACE "/$" "" CMAKE_INSTALL_PREFIX "${CMAKE_INSTALL_PREFIX}")
 
@@ -45,5 +45,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Dubble Sort/cmake-build-debug/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "C:/Users/davii/OneDrive - Mittuniversitetet/Skrivbordet/Universitet/Andra-år/Term-2/Period-2/Algoritm och datastruk-(dt064G)/Insertion Sort/INS_SORT/cmake-build-debug/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
